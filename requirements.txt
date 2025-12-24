@@ -1,8 +1,6 @@
 numpy
 pandas
+scikit-learn
+statsmodels
 matplotlib
 seaborn
-scikit-learn
-xgboost
-lightgbm
-tensorflow
